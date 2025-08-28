@@ -1,0 +1,4 @@
+raw_data/
+statements/
+.ipynb_checkpoints/
+*.ipynb
